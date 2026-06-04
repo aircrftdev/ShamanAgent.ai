@@ -1,0 +1,6 @@
+node_modules/
+.netlify/
+.DS_Store
+desktop-preview.png
+mobile-preview.png
+npm-debug.log*

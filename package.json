@@ -1,0 +1,13 @@
+{
+  "name": "shaman-agent-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shaman AI full-stack workspace prototype with Hermes Agent adapter.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SHAMAN AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <section class="auth-view" id="authView" aria-label="Shaman AI login">
+        <div class="auth-copy">
+          <p class="brand"><span>SHAMAN</span> <b>AI</b></p>
+          <p class="kicker">SUPER INTELLIGENT GUIDE</p>
+          <div class="rule"><i></i></div>
+          <h1>Your Guide.<br />Your Oracle.<br />Your Edge.</h1>
+          <p class="intro">
+            Shaman AI is your super intelligent decision partner. Blending
+            ancient wisdom with advanced intelligence to illuminate the best
+            path forward.
+          </p>
+          <form class="login-card glass-card" id="loginForm">
+            <label for="email">Access Workspace</label>
+            <div class="login-row">
+              <input id="email" name="email" type="email" value="founder@shaman.ai" autocomplete="email" />
+              <button type="submit">ENTER SHAMAN</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="owl-stage hero-owl" aria-label="Digital owl guide">
+          <img src="/assets/owl-hero-cutout.png" alt="Shaman AI luminous owl" />
+        </div>
+
+        <aside class="auth-panel glass-card">
+          <h2>REAL-TIME INSIGHTS</h2>
+          <div class="rule slim"><i></i></div>
+          <article>
+            <div class="target-icon" aria-hidden="true">
+              <span></span><span></span><span></span><b></b>
+            </div>
+            <div>
+              <h3>ANALYZE</h3>
+              <p>Scanning patterns and signals...</p>
+            </div>
+          </article>
+          <article>
+            <div class="hex-icon" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div>
+              <h3>SYNTHESIZE</h3>
+              <p>Connecting dots across systems...</p>
+            </div>
+          </article>
+          <article>
+            <div class="spark-icon" aria-hidden="true"></div>
+            <div>
+              <h3>GUIDE</h3>
+              <p>Delivering clarity and direction...</p>
+            </div>
+          </article>
+        </aside>
+      </section>
+
+      <section class="workspace is-hidden" id="workspace" aria-label="Shaman AI workspace">
+        <aside class="sidebar glass-card">
+          <p class="side-brand"><span>SHAMAN</span> <b>AI</b></p>
+          <nav aria-label="Workspace navigation">
+            <button class="active" data-view="command">
+              <svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16" /></svg>
+              Command
+            </button>
+            <button data-view="insights">
+              <svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8" /></svg>
+              Insights
+            </button>
+            <button data-view="guidance">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" /></svg>
+              Guidance
+            </button>
+            <button data-view="journey">
+              <svg viewBox="0 0 24 24"><path d="M12 4v16M6 8h12M8 16h8" /></svg>
+              Journey
+            </button>
+          </nav>
+          <div class="agent-status">
+            <span></span>
+            HERMES AGENT ONLINE
+          </div>
+        </aside>
+
+        <section class="workbench">
+          <header class="topbar glass-card">
+            <div>
+              <p class="eyebrow">LIVE DECISION WORKSPACE</p>
+              <h2 id="welcomeTitle">Welcome back</h2>
+            </div>
+            <button id="logoutButton">LOG OUT</button>
+          </header>
+
+          <section class="dashboard-grid">
+            <article class="oracle-workspace glass-card">
+              <div class="oracle-head">
+                <div>
+                  <p class="eyebrow">SHAMAN AI</p>
+                  <h2>Ask Shaman</h2>
+                </div>
+                <span class="pulse">LIVE</span>
+              </div>
+              <div class="oracle-scene">
+                <img src="/assets/owl-hero-cutout.png" alt="Shaman AI oracle" />
+              </div>
+              <div class="chat-log" id="chatLog" aria-live="polite"></div>
+              <form class="ask-composer" id="askForm">
+                <input
+                  id="askInput"
+                  type="text"
+                  placeholder="Ask anything..."
+                  autocomplete="off"
+                />
+                <button type="submit">ASK</button>
+              </form>
+            </article>
+
+            <article class="score-card glass-card">
+              <p class="eyebrow">INSIGHTS</p>
+              <div class="tabs"><span>TODAY</span><span>WEEK</span><span>MONTH</span></div>
+              <div class="score" aria-label="87% clarity score">
+                <div><strong id="clarityScore">87</strong><em>%</em><small>CLARITY SCORE</small></div>
+              </div>
+              <h3>Key Insight</h3>
+              <p id="keyInsight">
+                A window of opportunity is opening. Align your action with
+                long-term vision.
+              </p>
+            </article>
+
+            <article class="guidance-workspace glass-card">
+              <p class="eyebrow">GUIDANCE</p>
+              <h2>Recommended Focus</h2>
+              <strong id="recommendedFocus">Strategic Growth</strong>
+              <p>
+                Align resources, strengthen systems, and move with precision.
+              </p>
+              <div class="action-list" id="actionList"></div>
+            </article>
+
+            <article class="journey-workspace glass-card">
+              <p class="eyebrow">JOURNEY</p>
+              <ol id="journeyList"></ol>
+            </article>
+
+            <article class="signal-board glass-card">
+              <p class="eyebrow">REAL-TIME INSIGHTS</p>
+              <div class="signal-grid" id="signalGrid"></div>
+            </article>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
